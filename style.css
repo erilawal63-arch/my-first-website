@@ -351,3 +351,7 @@ footer a {
         font-size: 30px;
     }
 }
+.nav-links a.active {
+    color: var(--red);
+    font-weight: 700;
+}
