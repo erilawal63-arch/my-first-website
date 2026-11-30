@@ -123,11 +123,17 @@ header {
     transform: translateY(-4px);
 }
 
-/* PHOTO PLACEHOLDER */
-.hero-image {
-    width: 320px;
-    height: 400px;
-    flex-shrink: 0;
+.initials {
+    background: #f9edef;
+    color: #941d35;
+    font-family: 'Playfair Display', serif;
+    font-size: 100px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 8px solid white;
+    box-shadow: 0 15px 40px rgba(100,0,20,0.12);
 }
 
 .image-placeholder {
